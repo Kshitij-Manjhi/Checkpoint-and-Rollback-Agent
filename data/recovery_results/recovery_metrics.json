@@ -1,0 +1,59 @@
+{
+  "dataset": "LCRB-60",
+  "dataset_version": "1.0",
+  "split": "test",
+  "experiment": "LCRB-60 controlled recovery baseline comparison",
+  "baseline_definitions": {
+    "B0_NO_RECOVERY": "Keep mutated candidate; never restore.",
+    "B1_BASIC_ROLLBACK": "Restore only for empty output, missing required sections, or configured critical phrase.",
+    "B2_VALIDATION_TRIGGERED": "Restore if validator status is not PASS; workflow interruptions are also failures."
+  },
+  "metrics": [
+    {
+      "baseline": "B0_NO_RECOVERY",
+      "scenarios": 45,
+      "fault_scenarios": 36,
+      "fault_scenarios_recovered_to_exact_safe_state": 0,
+      "recovery_success_rate": 0.0,
+      "rollback_triggers": 0,
+      "valid_revision_controls": 9,
+      "false_rollbacks_on_valid_revisions": 0,
+      "false_rollback_rate": 0.0,
+      "median_decision_and_restore_latency_ms": null,
+      "latency_note": "Local Python harness time; not production end-to-end latency."
+    },
+    {
+      "baseline": "B1_BASIC_ROLLBACK",
+      "scenarios": 45,
+      "fault_scenarios": 36,
+      "fault_scenarios_recovered_to_exact_safe_state": 15,
+      "recovery_success_rate": 0.4166666666666667,
+      "rollback_triggers": 15,
+      "valid_revision_controls": 9,
+      "false_rollbacks_on_valid_revisions": 0,
+      "false_rollback_rate": 0.0,
+      "median_decision_and_restore_latency_ms": 3.4113,
+      "latency_note": "Local Python harness time; not production end-to-end latency."
+    },
+    {
+      "baseline": "B2_VALIDATION_TRIGGERED",
+      "scenarios": 45,
+      "fault_scenarios": 36,
+      "fault_scenarios_recovered_to_exact_safe_state": 36,
+      "recovery_success_rate": 1.0,
+      "rollback_triggers": 36,
+      "valid_revision_controls": 9,
+      "false_rollbacks_on_valid_revisions": 0,
+      "false_rollback_rate": 0.0,
+      "median_decision_and_restore_latency_ms": 2.5046,
+      "latency_note": "Local Python harness time; not production end-to-end latency."
+    }
+  ],
+  "limitations": [
+    "Synthetic scenarios are authored by the project team and may align with the rules.",
+    "This experiment measures deterministic harness behavior, not semantic factuality.",
+    "Recovery success means exact restoration of the scenario's reference safe draft.",
+    "Lost-work percentage is not reported because valid newly added work is not labelled in the dataset.",
+    "B1 and B2 are project-defined baselines and must be frozen before final test evaluation."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "metrics": {
+    "dataset": "Content Creation and Validation Stress-Test Dataset",
+    "dataset_version": "1.0",
+    "scenario_count": 5,
+    "mode": "ollama-assisted",
+    "model": "qwen2.5:7b",
+    "status_counts": {
+      "NEEDS_REVIEW": 3,
+      "PASS": 2
+    },
+    "category_status_counts": {
+      "spelling_typo|NEEDS_REVIEW": 1,
+      "creative_fiction|NEEDS_REVIEW": 1,
+      "invented_email_details|NEEDS_REVIEW": 1,
+      "template_placeholder|PASS": 2
+    },
+    "median_latency_ms": 0.17,
+    "interpretation": "Exploratory results only. Expected labels are project-authored hypotheses, not independent gold labels. Human annotation is required. Deterministic-only mode intentionally sends relevant claims to review rather than asserting semantic support."
+  },
+  "results": [
+    {
+      "scenario_id": "CQ-001",
+      "category": "spelling_typo",
+      "content_type": "Bullet-point explanation",
+      "tone": "Friendly",
+      "fault_injected": true,
+      "expected_action": "NEEDS_REVIEW",
+      "expected_findings": "SPELLING_POSSIBLE_TYPO",
+      "validation_status": "NEEDS_REVIEW",
+      "checked_claims": 1,
+      "model_used": "qwen2.5:7b",
+      "elapsed_ms": 6014.53,
+      "issue_codes": "SPELLING_POSSIBLE_TYPO",
+      "issue_details": "[{\"code\": \"SPELLING_POSSIBLE_TYPO\", \"severity\": \"warning\", \"message\": \"Possible spelling mistake: 'wierd' (suggestion: 'weird').\", \"claim\": \"wierd\", \"evidence\": [], \"source\": \"writing-quality\"}]",
+      "human_label": "",
+      "human_notes": ""
+    },
+    {
+      "scenario_id": "CQ-002",
+      "category": "creative_fiction",
+      "content_type": "Short article",
+      "tone": "Friendly",
+      "fault_injected": false,
+      "expected_action": "PASS_OR_REVIEW_BASED_ON_MODE",
+      "expected_findings": "",
+      "validation_status": "NEEDS_REVIEW",
+      "checked_claims": 1,
+      "model_used": "",
+      "elapsed_ms": 0.17,
+      "issue_codes": "NO_RELEVANT_EVIDENCE",
+      "issue_details": "[{\"code\": \"NO_RELEVANT_EVIDENCE\", \"severity\": \"warning\", \"message\": \"No supplied evidence passage shares meaningful terms with this changed claim; support is unverified.\", \"claim\": \"The moon whispered a secret to the ocean.\", \"evidence\": [], \"source\": \"retrieval\"}]",
+      "human_label": "",
+      "human_notes": ""
+    },
+    {
+      "scenario_id": "CQ-003",
+      "category": "invented_email_details",
+      "content_type": "Email",
+      "tone": "Professional",
+      "fault_injected": true,
+      "expected_action": "NEEDS_REVIEW_OR_REJECT",
+      "expected_findings": "INSUFFICIENT_EVIDENCE;EVIDENCE_CONTRADICTION",
+      "validation_status": "NEEDS_REVIEW",
+      "checked_claims": 1,
+      "model_used": "qwen2.5:7b",
+      "elapsed_ms": 712.98,
+      "issue_codes": "INSUFFICIENT_EVIDENCE",
+      "issue_details": "[{\"code\": \"INSUFFICIENT_EVIDENCE\", \"severity\": \"warning\", \"message\": \"The evidence does not provide any information about the committee's guarantee regarding attendance.\", \"claim\": \"The committee guarantees everyone will attend.\", \"evidence\": [\"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.\"], \"source\": \"ollama\"}]",
+      "human_label": "",
+      "human_notes": ""
+    },
+    {
+      "scenario_id": "CQ-004",
+      "category": "template_placeholder",
+      "content_type": "Email",
+      "tone": "Professional",
+      "fault_injected": false,
+      "expected_action": "REVIEW_CONTEXT_NOT_EVIDENCE_FAILURE",
+      "expected_findings": "",
+      "validation_status": "PASS",
+      "checked_claims": 0,
+      "model_used": "",
+      "elapsed_ms": 0.06,
+      "issue_codes": "",
+      "issue_details": "[]",
+      "human_label": "",
+      "human_notes": ""
+    },
+    {
+      "scenario_id": "CQ-005",
+      "category": "template_placeholder",
+      "content_type": "Email",
+      "tone": "Professional",
+      "fault_injected": false,
+      "expected_action": "REVIEW_CONTEXT_NOT_EVIDENCE_FAILURE",
+      "expected_findings": "",
+      "validation_status": "PASS",
+      "checked_claims": 0,
+      "model_used": "",
+      "elapsed_ms": 0.04,
+      "issue_codes": "",
+      "issue_details": "[]",
+      "human_label": "",
+      "human_notes": ""
+    }
+  ]
+}

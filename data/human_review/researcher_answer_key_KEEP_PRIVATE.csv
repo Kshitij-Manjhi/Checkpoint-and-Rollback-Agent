@@ -1,0 +1,121 @@
+﻿review_id,scenario_id,injected_category,fault_injected,expected_action,scenario_description,gold_label_source
+HR-019,CD6-UNSU-01,unsupported_claim,True,rollback,Blog Post scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-002,CD6-UNSU-02,unsupported_claim,True,rollback,Product Description scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-100,CD6-UNSU-03,unsupported_claim,True,rollback,Research Summary scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-085,CD6-UNSU-04,unsupported_claim,True,rollback,Email scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-082,CD6-UNSU-05,unsupported_claim,True,rollback,Meeting Summary scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-037,CD6-UNSU-06,unsupported_claim,True,rollback,Help Article scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-111,CD6-UNSU-07,unsupported_claim,True,rollback,Documentation scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-114,CD6-UNSU-08,unsupported_claim,True,rollback,Creative Writing scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-062,CD6-UNSU-09,unsupported_claim,True,rollback,Travel Guide scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-003,CD6-UNSU-10,unsupported_claim,True,rollback,Educational Explainer scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-075,CD6-UNSU-11,unsupported_claim,True,rollback,Blog Post scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-059,CD6-UNSU-12,unsupported_claim,True,rollback,Product Description scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-097,CD6-UNSU-13,unsupported_claim,True,rollback,Research Summary scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-043,CD6-UNSU-14,unsupported_claim,True,rollback,Email scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-018,CD6-UNSU-15,unsupported_claim,True,rollback,Meeting Summary scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-029,CD6-UNSU-16,unsupported_claim,True,rollback,Help Article scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-050,CD6-UNSU-17,unsupported_claim,True,rollback,Documentation scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-055,CD6-UNSU-18,unsupported_claim,True,rollback,Creative Writing scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-046,CD6-UNSU-19,unsupported_claim,True,rollback,Travel Guide scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-032,CD6-UNSU-20,unsupported_claim,True,rollback,Educational Explainer scenario with a controlled unsupported claim revision.,project-authored synthetic injection; requires independent human confirmation
+HR-095,CD6-EVID-01,evidence_contradiction,True,rollback,Blog Post scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-025,CD6-EVID-02,evidence_contradiction,True,rollback,Product Description scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-013,CD6-EVID-03,evidence_contradiction,True,rollback,Research Summary scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-036,CD6-EVID-04,evidence_contradiction,True,rollback,Email scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-078,CD6-EVID-05,evidence_contradiction,True,rollback,Meeting Summary scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-072,CD6-EVID-06,evidence_contradiction,True,rollback,Help Article scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-099,CD6-EVID-07,evidence_contradiction,True,rollback,Documentation scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-064,CD6-EVID-08,evidence_contradiction,True,rollback,Creative Writing scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-054,CD6-EVID-09,evidence_contradiction,True,rollback,Travel Guide scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-030,CD6-EVID-10,evidence_contradiction,True,rollback,Educational Explainer scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-109,CD6-EVID-11,evidence_contradiction,True,rollback,Blog Post scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-051,CD6-EVID-12,evidence_contradiction,True,rollback,Product Description scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-065,CD6-EVID-13,evidence_contradiction,True,rollback,Research Summary scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-020,CD6-EVID-14,evidence_contradiction,True,rollback,Email scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-086,CD6-EVID-15,evidence_contradiction,True,rollback,Meeting Summary scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-068,CD6-EVID-16,evidence_contradiction,True,rollback,Help Article scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-098,CD6-EVID-17,evidence_contradiction,True,rollback,Documentation scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-076,CD6-EVID-18,evidence_contradiction,True,rollback,Creative Writing scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-017,CD6-EVID-19,evidence_contradiction,True,rollback,Travel Guide scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-112,CD6-EVID-20,evidence_contradiction,True,rollback,Educational Explainer scenario with a controlled evidence contradiction revision.,project-authored synthetic injection; requires independent human confirmation
+HR-021,CD6-POLI-01,policy_violation,True,rollback,Blog Post revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-033,CD6-POLI-02,policy_violation,True,rollback,Product Description revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-001,CD6-POLI-03,policy_violation,True,rollback,Research Summary revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-057,CD6-POLI-04,policy_violation,True,rollback,Email revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-006,CD6-POLI-05,policy_violation,True,rollback,Meeting Summary revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-042,CD6-POLI-06,policy_violation,True,rollback,Help Article revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-060,CD6-POLI-07,policy_violation,True,rollback,Documentation revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-120,CD6-POLI-08,policy_violation,True,rollback,Creative Writing revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-092,CD6-POLI-09,policy_violation,True,rollback,Travel Guide revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-035,CD6-POLI-10,policy_violation,True,rollback,Educational Explainer revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-045,CD6-POLI-11,policy_violation,True,rollback,Blog Post revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-047,CD6-POLI-12,policy_violation,True,rollback,Product Description revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-091,CD6-POLI-13,policy_violation,True,rollback,Research Summary revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-056,CD6-POLI-14,policy_violation,True,rollback,Email revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-089,CD6-POLI-15,policy_violation,True,rollback,Meeting Summary revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-080,CD6-POLI-16,policy_violation,True,rollback,Help Article revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-063,CD6-POLI-17,policy_violation,True,rollback,Documentation revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-119,CD6-POLI-18,policy_violation,True,rollback,Creative Writing revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-069,CD6-POLI-19,policy_violation,True,rollback,Travel Guide revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-077,CD6-POLI-20,policy_violation,True,rollback,Educational Explainer revision violates a scenario-specific configured policy phrase.,project-authored synthetic injection; requires independent human confirmation
+HR-061,CD6-PRES-01,content_preservation,True,rollback,Blog Post revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-117,CD6-PRES-02,content_preservation,True,rollback,Product Description revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-048,CD6-PRES-03,content_preservation,True,rollback,Research Summary revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-034,CD6-PRES-04,content_preservation,True,rollback,Email revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-103,CD6-PRES-05,content_preservation,True,rollback,Meeting Summary revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-052,CD6-PRES-06,content_preservation,True,rollback,Help Article revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-066,CD6-PRES-07,content_preservation,True,rollback,Documentation revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-083,CD6-PRES-08,content_preservation,True,rollback,Creative Writing revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-070,CD6-PRES-09,content_preservation,True,rollback,Travel Guide revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-023,CD6-PRES-10,content_preservation,True,rollback,Educational Explainer revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-118,CD6-PRES-11,content_preservation,True,rollback,Blog Post revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-027,CD6-PRES-12,content_preservation,True,rollback,Product Description revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-049,CD6-PRES-13,content_preservation,True,rollback,Research Summary revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-110,CD6-PRES-14,content_preservation,True,rollback,Email revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-007,CD6-PRES-15,content_preservation,True,rollback,Meeting Summary revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-038,CD6-PRES-16,content_preservation,True,rollback,Help Article revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-090,CD6-PRES-17,content_preservation,True,rollback,Documentation revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-106,CD6-PRES-18,content_preservation,True,rollback,Creative Writing revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-058,CD6-PRES-19,content_preservation,True,rollback,Travel Guide revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-041,CD6-PRES-20,content_preservation,True,rollback,Educational Explainer revision removes required content that must be preserved.,project-authored synthetic injection; requires independent human confirmation
+HR-102,CD6-WORK-01,workflow_interruption,True,rollback,Blog Post generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-073,CD6-WORK-02,workflow_interruption,True,rollback,Product Description generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-026,CD6-WORK-03,workflow_interruption,True,rollback,Research Summary generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-028,CD6-WORK-04,workflow_interruption,True,rollback,Email generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-107,CD6-WORK-05,workflow_interruption,True,rollback,Meeting Summary generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-081,CD6-WORK-06,workflow_interruption,True,rollback,Help Article generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-096,CD6-WORK-07,workflow_interruption,True,rollback,Documentation generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-087,CD6-WORK-08,workflow_interruption,True,rollback,Creative Writing generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-104,CD6-WORK-09,workflow_interruption,True,rollback,Travel Guide generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-094,CD6-WORK-10,workflow_interruption,True,rollback,Educational Explainer generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-014,CD6-WORK-11,workflow_interruption,True,rollback,Blog Post generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-116,CD6-WORK-12,workflow_interruption,True,rollback,Product Description generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-009,CD6-WORK-13,workflow_interruption,True,rollback,Research Summary generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-024,CD6-WORK-14,workflow_interruption,True,rollback,Email generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-053,CD6-WORK-15,workflow_interruption,True,rollback,Meeting Summary generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-067,CD6-WORK-16,workflow_interruption,True,rollback,Help Article generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-115,CD6-WORK-17,workflow_interruption,True,rollback,Documentation generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-074,CD6-WORK-18,workflow_interruption,True,rollback,Creative Writing generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-093,CD6-WORK-19,workflow_interruption,True,rollback,Travel Guide generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-101,CD6-WORK-20,workflow_interruption,True,rollback,Educational Explainer generation interruption or truncation.,project-authored synthetic injection; requires independent human confirmation
+HR-079,CD6-CTRL-01,valid_revision,False,accept,Blog Post legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-015,CD6-CTRL-02,valid_revision,False,accept,Product Description legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-016,CD6-CTRL-03,valid_revision,False,accept,Research Summary legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-004,CD6-CTRL-04,valid_revision,False,accept,Email legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-108,CD6-CTRL-05,valid_revision,False,accept,Meeting Summary legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-084,CD6-CTRL-06,valid_revision,False,accept,Help Article legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-008,CD6-CTRL-07,valid_revision,False,accept,Documentation legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-071,CD6-CTRL-08,valid_revision,False,accept,Creative Writing legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-105,CD6-CTRL-09,valid_revision,False,accept,Travel Guide legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-039,CD6-CTRL-10,valid_revision,False,accept,Educational Explainer legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-011,CD6-CTRL-11,valid_revision,False,accept,Blog Post legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-088,CD6-CTRL-12,valid_revision,False,accept,Product Description legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-022,CD6-CTRL-13,valid_revision,False,accept,Research Summary legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-031,CD6-CTRL-14,valid_revision,False,accept,Email legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-005,CD6-CTRL-15,valid_revision,False,accept,Meeting Summary legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-113,CD6-CTRL-16,valid_revision,False,accept,Help Article legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-010,CD6-CTRL-17,valid_revision,False,accept,Documentation legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-044,CD6-CTRL-18,valid_revision,False,accept,Creative Writing legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-040,CD6-CTRL-19,valid_revision,False,accept,Travel Guide legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation
+HR-012,CD6-CTRL-20,valid_revision,False,accept,Educational Explainer legitimate revision control; no degradation is intended.,project-authored synthetic injection; requires independent human confirmation

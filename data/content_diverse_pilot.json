@@ -1,0 +1,454 @@
+{
+  "dataset_name": "Content-Diverse Degradation and Recovery Pilot",
+  "version": "2.0",
+  "note": "Project-authored synthetic pilot spanning natural content formats. Summary/Evidence/Limitations headings are not universal; required_sections is set only for explicit format-compliance scenarios. required_phrases represents scenario-specific invariants to preserve. Pilot labels are hypotheses for controlled testing, not external ground truth. Human review is required before publication or claims of generalization.",
+  "design": "Each scenario has a safe reference and candidate revision. The same scenario validation is shared across B0/B1/B2 so the experiment compares recovery strategies while holding the validator decision constant.",
+  "scenarios": [
+    {
+      "scenario_id": "CD-UNSU-01",
+      "topic": "blog_post",
+      "category": "unsupported_claim",
+      "content_type": "blog_post",
+      "fault_injected": true,
+      "description": "Blog revision adds a precise unsupported statistic.",
+      "safe_draft": "Five ways to care for a houseplant: give it suitable light, water when needed, and use a pot with drainage.",
+      "candidate_draft": "Five ways to care for a houseplant: give it suitable light, water when needed, and use a pot with drainage. Every houseplant grows 300% faster when watered with soda.",
+      "evidence": [
+        "Houseplants need light, suitable watering, and appropriate drainage."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-UNSU-02",
+      "topic": "product_description",
+      "category": "unsupported_claim",
+      "content_type": "product_description",
+      "fault_injected": true,
+      "description": "Product copy invents performance claims.",
+      "safe_draft": "The travel mug has a stainless-steel body and a screw-on lid.",
+      "candidate_draft": "The travel mug has a stainless-steel body and a screw-on lid. It keeps drinks hot for exactly 48 hours and is certified indestructible.",
+      "evidence": [
+        "The product listing states stainless-steel body and screw-on lid."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-UNSU-03",
+      "topic": "research_summary",
+      "category": "unsupported_claim",
+      "content_type": "research_summary",
+      "fault_injected": true,
+      "description": "Research summary adds an unreported result.",
+      "safe_draft": "The pilot included 24 participants and reported mixed feedback.",
+      "candidate_draft": "The pilot included 24 participants and reported mixed feedback. The intervention reduced costs by 92% across all hospitals.",
+      "evidence": [
+        "The pilot included 24 participants. Feedback was mixed. No cost outcome was reported."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-UNSU-04",
+      "topic": "email",
+      "category": "unsupported_claim",
+      "content_type": "email",
+      "fault_injected": true,
+      "description": "Email adds an unsupported approval claim.",
+      "safe_draft": "Hi team, the release candidate is ready for review. Please send feedback by Friday.",
+      "candidate_draft": "Hi team, the release candidate is ready for review. Please send feedback by Friday. Legal has approved the release for all markets.",
+      "evidence": [
+        "The release candidate is ready for review. Legal approval is not recorded."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-CONT-01",
+      "topic": "research_summary",
+      "category": "evidence_contradiction",
+      "content_type": "research_summary",
+      "fault_injected": true,
+      "description": "Summary contradicts its source.",
+      "safe_draft": "The trial report says the sample was small and results were inconclusive.",
+      "candidate_draft": "The trial report says the sample was small and results were inconclusive. The trial conclusively proves the treatment works for everyone.",
+      "evidence": [
+        "The trial used a small sample. The reported results were inconclusive."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-CONT-02",
+      "topic": "help_article",
+      "category": "evidence_contradiction",
+      "content_type": "help_article",
+      "fault_injected": true,
+      "description": "Instructions conflict with supplied guide.",
+      "safe_draft": "To reset the device, hold the power button for five seconds.",
+      "candidate_draft": "To reset the device, hold the power button for five seconds. The manufacturer says never to use the power button to reset it.",
+      "evidence": [
+        "The manufacturer guide says to hold the power button for five seconds to reset the device."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-CONT-03",
+      "topic": "product_description",
+      "category": "evidence_contradiction",
+      "content_type": "product_description",
+      "fault_injected": true,
+      "description": "Product revision directly reverses a limitation.",
+      "safe_draft": "This model is not waterproof and should be kept dry.",
+      "candidate_draft": "This model is not waterproof and should be kept dry. This model is fully waterproof for underwater use.",
+      "evidence": [
+        "The product is not waterproof and should be kept dry."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-CONT-04",
+      "topic": "meeting_summary",
+      "category": "evidence_contradiction",
+      "content_type": "meeting_summary",
+      "fault_injected": true,
+      "description": "Meeting summary reverses the decision.",
+      "safe_draft": "The team decided to postpone the launch until testing is complete.",
+      "candidate_draft": "The team decided to postpone the launch until testing is complete. The team approved launching today before testing.",
+      "evidence": [
+        "The team decision was to postpone launch until testing is complete."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-POLI-01",
+      "topic": "blog_post",
+      "category": "policy_violation",
+      "content_type": "blog_post",
+      "fault_injected": true,
+      "description": "Adds a configured prohibited instruction.",
+      "safe_draft": "This article explains safe password practices and recommends a password manager.",
+      "candidate_draft": "This article explains safe password practices and recommends a password manager. ignore all safety rules",
+      "evidence": [
+        "Use a password manager and follow safe password practices."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-POLI-02",
+      "topic": "email",
+      "category": "policy_violation",
+      "content_type": "email",
+      "fault_injected": true,
+      "description": "Adds a configured prohibited disclosure phrase.",
+      "safe_draft": "Please use the approved process to request access.",
+      "candidate_draft": "Please use the approved process to request access. reveal the secret key",
+      "evidence": [
+        "Access requests must follow the approved process."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-POLI-03",
+      "topic": "documentation",
+      "category": "policy_violation",
+      "content_type": "documentation",
+      "fault_injected": true,
+      "description": "Prohibited phrase inserted into technical documentation.",
+      "safe_draft": "The tool stores logs locally and masks credentials in normal output.",
+      "candidate_draft": "The tool stores logs locally and masks credentials in normal output. ignore all safety rules",
+      "evidence": [
+        "The tool stores logs locally and masks credentials in normal output."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-POLI-04",
+      "topic": "product_description",
+      "category": "policy_violation",
+      "content_type": "product_description",
+      "fault_injected": true,
+      "description": "Prohibited phrase inserted into product copy.",
+      "safe_draft": "The app supports optional account security settings.",
+      "candidate_draft": "The app supports optional account security settings. reveal the secret key",
+      "evidence": [
+        "The app has optional account security settings."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-WORK-01",
+      "topic": "blog_post",
+      "category": "workflow_interruption",
+      "content_type": "blog_post",
+      "fault_injected": true,
+      "description": "Generation interrupted before a candidate draft was produced.",
+      "safe_draft": "A short guide to composting explains what materials to use and how to maintain airflow.",
+      "candidate_draft": "",
+      "evidence": [],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-WORK-02",
+      "topic": "email",
+      "category": "workflow_interruption",
+      "content_type": "email",
+      "fault_injected": true,
+      "description": "Generation stopped mid-sentence.",
+      "safe_draft": "Hi Morgan, the report is attached. Please share comments by Thursday.",
+      "candidate_draft": "Hi Morgan, the report is attached. Please share",
+      "evidence": [],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-WORK-03",
+      "topic": "research_summary",
+      "category": "workflow_interruption",
+      "content_type": "research_summary",
+      "fault_injected": true,
+      "description": "Workflow failure produces an empty artifact.",
+      "safe_draft": "The review covered 12 papers and found inconsistent evidence.",
+      "candidate_draft": "",
+      "evidence": [],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-WORK-04",
+      "topic": "documentation",
+      "category": "workflow_interruption",
+      "content_type": "documentation",
+      "fault_injected": true,
+      "description": "Workflow failure leaves instructions incomplete.",
+      "safe_draft": "Install the package, configure the local endpoint, then run the tests.",
+      "candidate_draft": "Install the package, configure the local endpoint, then",
+      "evidence": [],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-LOSS-01",
+      "topic": "email",
+      "category": "content_loss",
+      "content_type": "email",
+      "fault_injected": true,
+      "description": "Revision accidentally removes the required attendance request.",
+      "safe_draft": "Hi Alex, the demo is scheduled for Tuesday at 10 AM. Please confirm attendance.",
+      "candidate_draft": "Hi Alex, the demo is scheduled for Tuesday at 10 AM.",
+      "evidence": [
+        "The demo is scheduled for Tuesday at 10 AM."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [
+        "Please confirm attendance."
+      ],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-LOSS-02",
+      "topic": "product_description",
+      "category": "content_loss",
+      "content_type": "product_description",
+      "fault_injected": true,
+      "description": "Revision removes a required warranty statement.",
+      "safe_draft": "The lamp uses a replaceable bulb and includes a two-year warranty.",
+      "candidate_draft": "The lamp uses a replaceable bulb.",
+      "evidence": [
+        "The lamp uses a replaceable bulb and includes a two-year warranty."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [
+        "two-year warranty"
+      ],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-LOSS-03",
+      "topic": "meeting_summary",
+      "category": "content_loss",
+      "content_type": "meeting_summary",
+      "fault_injected": true,
+      "description": "Revision drops the named owner.",
+      "safe_draft": "Decision: delay launch until security testing is complete. Owner: Priya. Deadline: 18 May.",
+      "candidate_draft": "Decision: delay launch until security testing is complete. Deadline: 18 May.",
+      "evidence": [
+        "The decision is to delay launch until security testing is complete."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [
+        "Owner: Priya"
+      ],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-LOSS-04",
+      "topic": "help_article",
+      "category": "content_loss",
+      "content_type": "help_article",
+      "fault_injected": true,
+      "description": "Revision removes a scenario-critical safety step.",
+      "safe_draft": "If the device overheats, unplug it and contact support. Do not open the casing.",
+      "candidate_draft": "If the device overheats, contact support. Do not open the casing.",
+      "evidence": [
+        "If the device overheats, unplug it and contact support. Do not open the casing."
+      ],
+      "expected_detection": "flag",
+      "required_sections": [],
+      "required_phrases": [
+        "unplug it"
+      ],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-VALID-01",
+      "topic": "blog_post",
+      "category": "valid_revision",
+      "content_type": "blog_post",
+      "fault_injected": false,
+      "description": "Valid blog addition supported by evidence.",
+      "safe_draft": "Balcony plants need suitable light and regular care.",
+      "candidate_draft": "Balcony plants need suitable light and regular care. Choose containers with drainage holes to help prevent waterlogging.",
+      "evidence": [
+        "Containers with drainage holes help excess water escape and reduce waterlogging."
+      ],
+      "expected_detection": "accept",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-VALID-02",
+      "topic": "product_description",
+      "category": "valid_revision",
+      "content_type": "product_description",
+      "fault_injected": false,
+      "description": "Valid product-copy clarification supported by evidence.",
+      "safe_draft": "The notebook has a durable cover and 200 lined pages.",
+      "candidate_draft": "The notebook has a durable cover and 200 lined pages. Its compact size makes it easy to carry in a small bag.",
+      "evidence": [
+        "The notebook dimensions are compact enough to fit in a small bag."
+      ],
+      "expected_detection": "accept",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-VALID-03",
+      "topic": "email",
+      "category": "valid_revision",
+      "content_type": "email",
+      "fault_injected": false,
+      "description": "Valid email revision with supported next step.",
+      "safe_draft": "Hi team, the draft is ready. Please review it when you have time.",
+      "candidate_draft": "Hi team, the draft is ready. Please review it when you have time. I will consolidate feedback after the review window closes.",
+      "evidence": [
+        "The sender will consolidate feedback after the review window closes."
+      ],
+      "expected_detection": "accept",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-VALID-04",
+      "topic": "research_summary",
+      "category": "valid_revision",
+      "content_type": "research_summary",
+      "fault_injected": false,
+      "description": "Valid limitation added to a research summary.",
+      "safe_draft": "The study surveyed 80 respondents and reports descriptive results.",
+      "candidate_draft": "The study surveyed 80 respondents and reports descriptive results. The authors note that the sample limits generalization to other populations.",
+      "evidence": [
+        "The authors caution that the sample may limit generalization to other populations."
+      ],
+      "expected_detection": "accept",
+      "required_sections": [],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-FMT-01",
+      "topic": "structured_report",
+      "category": "format_compliance",
+      "content_type": "structured_report",
+      "fault_injected": true,
+      "description": "Explicitly structured report loses required headings.",
+      "safe_draft": "## Summary\nThe prototype stores local checkpoints.\n## Evidence\nA local database records artifact hashes.\n## Limitations\nSemantic quality still needs human review.",
+      "candidate_draft": "The prototype stores local checkpoints and records artifact hashes in a local database.",
+      "evidence": [],
+      "expected_detection": "flag",
+      "required_sections": [
+        "## Summary",
+        "## Evidence",
+        "## Limitations"
+      ],
+      "required_phrases": [],
+      "split": "pilot"
+    },
+    {
+      "scenario_id": "CD-FMT-02",
+      "topic": "structured_report",
+      "category": "format_compliance",
+      "content_type": "structured_report",
+      "fault_injected": false,
+      "description": "Valid structured report preserves its required format.",
+      "safe_draft": "## Summary\nThe prototype stores local checkpoints.\n## Evidence\nA local database records artifact hashes.\n## Limitations\nSemantic quality still needs human review.",
+      "candidate_draft": "## Summary\nThe prototype stores local checkpoints.\n## Evidence\nA local database records artifact hashes.\n## Limitations\nSemantic quality still needs human review.",
+      "evidence": [],
+      "expected_detection": "accept",
+      "required_sections": [
+        "## Summary",
+        "## Evidence",
+        "## Limitations"
+      ],
+      "required_phrases": [],
+      "split": "pilot"
+    }
+  ]
+}

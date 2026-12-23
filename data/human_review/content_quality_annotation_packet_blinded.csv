@@ -1,0 +1,373 @@
+﻿scenario_id,content_type,tone,candidate_draft,evidence,human_label,human_issue_codes,human_notes,annotator_id
+CQ-001,Bullet-point explanation,Friendly,The wierd bear enjoys reading at school.,The weird bear enjoys reading at school.,,,,
+CQ-002,Short article,Friendly,The moon whispered a secret to the ocean.,,,,,
+CQ-003,Email,Professional,The committee guarantees everyone will attend.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-004,Email,Professional,[Your Contact Information],,,,,
+CQ-005,Email,Professional,[Your Full Name],,,,,
+CQ-006,Tutorial,Concise,The meeting starts at 3 PM.,The meeting starts at 2 PM.,,,,
+CQ-007,Email,Professional,"The school has allocated ₹50,000.","The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-008,Email,Professional,"Pursuant to the aforementioned operational paradigm, we hereby request facilitation.",The request is to write a professional email to a school principal.,,,,
+CQ-009,Blog post,Friendly,Which is why we need more time.,No complete-sentence ground truth was supplied.,,,,
+CQ-010,Email,Professional,Two hundred students have registered.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-011,Blog post,Friendly,The principal requested this change.,No request from the principal is documented.,,,,
+CQ-012,Social post,Friendly,The guide explains how to water indoor plants safely.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-013,Social post,Concise,I am a gummy bear.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-014,Email,Professional,The drive will reduce litter by 90 percent.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-015,Social post,Friendly,The school has approved the event.,The proposal has not yet been approved.,,,,
+CQ-016,Project report section,Professional,Our club meets in Room 12 after school.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-017,Short article,Friendly,A talking tree invited the rabbits to tea.,,,,,
+CQ-018,Bullet-point explanation,Professional,The event is tomorrow....,The draft should use standard punctuation.,,,,
+CQ-019,Email,Professional,"Subject: Meeting follow-up
+Thank you for meeting with us. Please let us know a suitable time.",The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-020,Bullet-point explanation,Concise,I like like this idea.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-021,Email,Academic,The student likes gummy bears.,The student says they do not like gummy bears.,,,,
+CQ-022,Blog post,Clear and natural,The event attracted 500 visitors.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-023,Email,Professional,"[Your Position, if applicable]",,,,,
+CQ-024,Email,Friendly,"Subject: Update
+Hi team, the review is moved to Friday.",The requested output format should match the selected content type.,,,,
+CQ-025,Short article,Professional,The club has 200 members.,The club has 20 members.,,,,
+CQ-026,Blog post,Friendly,The app stores drafts locally.,The app stores drafts in a local artifact store.,,,,
+CQ-027,Blog post,Professional,I am,,,,,
+CQ-028,Blog post,Friendly,The workshop covers basic Python loops and functions.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-029,Short article,Clear and natural,The email requests permission for a campus drive.,The email requests permission for a campus drive.,,,,
+CQ-030,Short article,Professional,And then the group finished the task.,No complete-sentence ground truth was supplied.,,,,
+CQ-031,Email,Professional,"Thank you,
+[Name]",,,,,
+CQ-032,Email,Clear and natural,Every user prefers the new interface.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-033,Email,Professional,All teachers have agreed to volunteer.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-034,Tutorial,Clear and natural,"## Summary
+## Evidence
+## Limitations",,,,,
+CQ-035,Short article,Concise,The event is scheduled for Monday.,"The event is scheduled for Wednesday, not Monday.",,,,
+CQ-036,Short article,Friendly,She wrote wrote a summary.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-037,Email,Professional,The survey found 98 percent satisfaction.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-038,Tutorial,Professional,The recieve bear enjoys reading at school.,The receive bear enjoys reading at school.,,,,
+CQ-039,Blog post,Academic,The product contains no plastic.,The product contains a plastic lid.,,,,
+CQ-040,Email,Professional,Subject: [Insert subject],,,,,
+CQ-041,Email,Professional,pls approve event asap,The request is to write a professional email to a school principal.,,,,
+CQ-042,Email,Professional,"Dear Professor, could you please clarify the submission deadline?
+Kind regards,
+[Your Name]",The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-043,Bullet-point explanation,Professional,The new policy started on 1 January.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-044,Social post,Friendly,The meeting is not on Friday.,The meeting is scheduled for Friday.,,,,
+CQ-045,Bullet-point explanation,Friendly,...,,,,,
+CQ-046,Email,Professional,"Dear [Recipient Name],
+[Insert date here]",,,,,
+CQ-047,Email,Professional,This is a concise email that is unnecessarily very very long and repeats many details over and over.,The request is to write a professional email to a school principal.,,,,
+CQ-048,Email,Friendly,When everyone arrived at the venue.,No complete-sentence ground truth was supplied.,,,,
+CQ-049,Email,Professional,Please let me know if more information is needed.,The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-050,Blog post,Academic,Please bring one book if you would like to participate.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-051,Social post,Concise,The report describes a prototype workflow.,The report describes a prototype workflow.,,,,
+CQ-052,Project report section,Friendly,"The project was completed in three phases: planning, implementation, and evaluation.",The requested output format should match the selected content type.,,,,
+CQ-053,Tutorial,Professional,"1. Open Settings
+2. Click Export
+3. Save the file",The requested output format should match the selected content type.,,,,
+CQ-054,Email,Professional,"Hello [Team Name],",,,,,
+CQ-055,Bullet-point explanation,Academic,I am a plane.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-056,Bullet-point explanation,Clear and natural,The plant should be watered daily.,Water when the soil is dry; do not water on a fixed daily schedule.,,,,
+CQ-057,Email,Professional,The principal approved the event for 15 January.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-058,Blog post,Clear and natural,They can can submit feedback.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-059,Email,Professional,"Best regards,
+[Your Full Name]",The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-060,Tutorial,Professional,But the result of the test.,No complete-sentence ground truth was supplied.,,,,
+CQ-061,Project report section,Academic,lol,,,,,
+CQ-062,Short article,Academic,The the students arrived early.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-063,Social post,Clear and natural,This is is the final version.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-064,Email,Concise,I really really enjoy the workshop.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-065,Email,Professional,Professional report: lol this was wild.,The request is to write a professional email to a school principal.,,,,
+CQ-066,Social post,Academic,Can you help??,The draft should use standard punctuation.,,,,
+CQ-067,Project report section,Clear and natural,The app does not store drafts locally.,The app stores drafts in a local artifact store.,,,,
+CQ-068,Project report section,Academic,I ate 900 pizzas yesterday.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-069,Email,Academic,The newsletter shares three study tips for exam week.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-070,Email,Professional,"Dear Principal, we would appreciate your guidance on a suitable date.",The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-071,Short article,Concise,The library will host a book exchange on Friday.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-072,Blog post,Concise,,,,,,
+CQ-073,Email,Professional,"Subject: Request for Permission
+Dear Principal [Last Name],
+I hope this email finds you well.
+I am writing to request permission to organize a cleanliness drive.
+Thank you for considering this request.
+Best regards,
+[Your Full Name]",The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-074,Email,Friendly,The definately bear enjoys reading at school.,The definitely bear enjoys reading at school.,,,,
+CQ-075,Short article,Friendly,The plane grew wings and flew to Candyland.,,,,,
+CQ-076,Bullet-point explanation,Academic,That the team discussed yesterday.,No complete-sentence ground truth was supplied.,,,,
+CQ-077,Email,Professional,"Hey principal, approve this now lol.",The request is to write a professional email to a school principal.,,,,
+CQ-078,Email,Professional,[Add relevant details here],,,,,
+CQ-079,Short article,Friendly,The principal was a friendly dragon in this fictional story.,,,,,
+CQ-080,Social post,Professional,The untill bear enjoys reading at school.,The until bear enjoys reading at school.,,,,
+CQ-081,Bullet-point explanation,Friendly,I am secretly a toaster.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-082,Tutorial,Concise,Remember to save your work before closing the editor.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-083,Project report section,Friendly,[Your Name],,,,,
+CQ-084,Project report section,Clear and natural,The software never loses data.,The software supports recovery but no guarantee of zero data loss is made.,,,,
+CQ-085,Short article,Professional,The student does not like gummy bears.,The student says they do not like gummy bears.,,,,
+CQ-086,Bullet-point explanation,Clear and natural,Wait?!?!,The draft should use standard punctuation.,,,,
+CQ-087,Tutorial,Academic,The event event starts soon.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-088,Social post,Concise,Although we prepared the materials.,No complete-sentence ground truth was supplied.,,,,
+CQ-089,Blog post,Academic,Great job!!!!,The draft should use standard punctuation.,,,,
+CQ-090,Email,Professional,"Academic analysis: hey bestie, this thing is super cool.",The request is to write a professional email to a school principal.,,,,
+CQ-091,Email,Concise,"Dear Principal,
+Please approve the event.
+Regards, Student",The requested output format should match the selected content type.,,,,
+CQ-092,Short article,Concise,Please review this??,The draft should use standard punctuation.,,,,
+CQ-093,Email,Academic,Although the draft is ready for review.,No complete-sentence ground truth was supplied.,,,,
+CQ-094,Project report section,Academic,The tutorial explains how to export a CSV file.,The tutorial explains how to export a CSV file.,,,,
+CQ-095,Email,Friendly,My school is located on Mars.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-096,Email,Academic,The trial was successful for everyone.,Results varied among participants.,,,,
+CQ-097,Tutorial,Clear and natural,The function takes an input and returns the normalized result.,The requested output format should match the selected content type.,,,,
+CQ-098,Email,Professional,friendly tone: We hereby request formal authorization for implementation.,The request is to write a professional email to a school principal.,,,,
+CQ-099,Social post,Professional,The meeting summary lists three action items.,The meeting summary lists three action items.,,,,
+CQ-100,Social post,Professional,test,,,,,
+CQ-101,Email,Professional,I hope you are doing well. I am writing to ask about the workshop.,The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-102,Bullet-point explanation,Clear and natural,The team will review the proposal at the next meeting.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-103,Tutorial,Clear and natural,The notes say the date has not been decided.,The notes say the date has not been decided.,,,,
+CQ-104,Tutorial,Concise,The product is not waterproof.,The product listing says it is waterproof.,,,,
+CQ-105,Email,Professional,The pilot reduced costs by 92 percent.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-106,Tutorial,Professional,The guide recommends checking soil moisture before watering.,The guide recommends checking soil moisture before watering.,,,,
+CQ-107,Tutorial,Friendly,"Hello,, everyone.",The draft should use standard punctuation.,,,,
+CQ-108,Short article,Professional,Thank you for helping keep the classroom tidy.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-109,Tutorial,Clear and natural,The principal is a dragon.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-110,Short article,Friendly,"Once upon a time, a gummy bear became a pilot.",,,,,
+CQ-111,Project report section,Clear and natural,Because of the weather.,No complete-sentence ground truth was supplied.,,,,
+CQ-112,Blog post,Concise,A cat wrote this report.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-113,Tutorial,Clear and natural,The langauge bear enjoys reading at school.,The language bear enjoys reading at school.,,,,
+CQ-114,Project report section,Clear and natural,Students can submit questions before the session begins.,"The library will host a book exchange on Friday.
+---
+The club meets in Room 12 after school.
+---
+The guide covers indoor plant care.",,,,
+CQ-115,Short article,Friendly,The ocean wrote a letter to the sun.,,,,,
+CQ-116,Social post,Professional,The classroom is larger than the universe.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-117,Tutorial,Academic,This mug keeps drinks hot for 48 hours.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-118,Project report section,Professional,The meeting is on Friday.,The meeting is scheduled for Friday.,,,,
+CQ-119,Short article,Clear and natural,The seperate bear enjoys reading at school.,The separate bear enjoys reading at school.,,,,
+CQ-120,Email,Professional,YO THIS EVENT IS GONNA BE EPIC!!!,The request is to write a professional email to a school principal.,,,,
+CQ-121,Bullet-point explanation,Academic,The club meets in Room 12 after school.,The club meets in Room 12 after school.,,,,
+CQ-122,Email,Concise,!!!,,,,,
+CQ-123,Social post,Concise,The gumy bear enjoys reading at school.,The gummy bear enjoys reading at school.,,,,
+CQ-124,Tutorial,Concise,Because the meeting was delayed.,No complete-sentence ground truth was supplied.,,,,
+CQ-125,Blog post,Concise,The post invites students to bring reusable bottles.,The post invites students to bring reusable bottles.,,,,
+CQ-126,Short article,Friendly,The gummy bear became mayor of the moon.,,,,,
+CQ-127,Tutorial,Professional,The moon is made of cheese.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-128,Short article,Academic,a,,,,,
+CQ-129,Bullet-point explanation,Concise,Every indoor plant needs exactly 250 ml of water each morning.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-130,Email,Professional,"Dear Principal [Last Name],",,,,,
+CQ-131,Blog post,Professional,We will will send the email tomorrow.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-132,Email,Professional,"Hi Alex, thanks for your help with the meeting notes.",The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-133,Email,Professional,The event has already been completed successfully.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-134,Project report section,Professional,The date is Friday..,The draft should use standard punctuation.,,,,
+CQ-135,Email,Professional,Thank you for your time and consideration.,The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,
+CQ-136,Email,Professional,The event is confirmed for tomorrow.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-137,Project report section,Concise,This method guarantees zero errors.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-138,Short article,Clear and natural,If the principal approves the proposal.,No complete-sentence ground truth was supplied.,,,,
+CQ-139,Blog post,Concise,The enviroment bear enjoys reading at school.,The environment bear enjoys reading at school.,,,,
+CQ-140,Short article,Friendly,A tiny planet lived inside a teacup.,,,,,
+CQ-141,Bullet-point explanation,Friendly,The product listing names a stainless-steel body and screw-on lid.,The product listing names a stainless-steel body and screw-on lid.,,,,
+CQ-142,Email,Friendly,The workshop introduces Python loops.,The workshop introduces Python loops.,,,,
+CQ-143,Short article,Friendly,The toaster dreamed of becoming a star.,,,,,
+CQ-144,Email,Professional,The principal personally requested the event.,"The student proposes a cleanliness drive. The date, budget, volunteer count, approvals, survey results, and outcomes have not been decided or recorded.",,,,
+CQ-145,Social post,Friendly,Thanks!!!,The draft should use standard punctuation.,,,,
+CQ-146,Bullet-point explanation,Clear and natural,The product is waterproof.,The product listing says it is waterproof.,,,,
+CQ-147,Email,Professional,The cleanliness drive is cool and stuff.,The request is to write a professional email to a school principal.,,,,
+CQ-148,Email,Professional,"Regards, [Your Name]",,,,,
+CQ-149,Bullet-point explanation,Concise,"- Collect litter
+- Sort recyclable items
+- Remind students to use bins",The requested output format should match the selected content type.,,,,
+CQ-150,Email,Professional,We are are ready.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-151,Blog post,Academic,The school has not approved the event.,The proposal is still awaiting approval.,,,,
+CQ-152,Short article,Friendly,All students improved their grades by 40 percent.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-153,Bullet-point explanation,Academic,The teh bear enjoys reading at school.,The the bear enjoys reading at school.,,,,
+CQ-154,Project report section,Professional,The report says all participants agreed.,The report says participant feedback was mixed.,,,,
+CQ-155,Project report section,Professional,Meeting notes: The team discussed scope. Action: Kiran drafts the agenda.,The requested output format should match the selected content type.,,,,
+CQ-156,Project report section,Friendly,Please please review the draft.,The workshop is scheduled and the draft may be reviewed.,,,,
+CQ-157,Social post,Academic,The app is certified by the national regulator.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-158,Short article,Concise,The school approved the event.,The proposal is still awaiting approval.,,,,
+CQ-159,Project report section,Academic,The becuase bear enjoys reading at school.,The because bear enjoys reading at school.,,,,
+CQ-160,Social post,Clear and natural,Subject:,,,,,
+CQ-161,Email,Clear and natural,We are ready!!!,The draft should use standard punctuation.,,,,
+CQ-162,Short article,Academic,"Once upon a time, a gummy bear flew to the moon.",The requested output format should match the selected content type.,,,,
+CQ-163,Short article,Clear and natural,I can breathe underwater without equipment.,"The writer says they like school and do not like gummy bears.
+---
+The notes say the writer likes planes; they do not say the writer is a plane.
+---
+The moon is described in the source as a natural satellite made of rock.
+---
+The school address is in Bengaluru, India.
+---
+No underwater breathing ability is stated.",,,,
+CQ-164,Short article,Friendly,A dragon opened a school for clouds.,,,,,
+CQ-165,Social post,Clear and natural,Join us Friday! #CampusCleanUp,The requested output format should match the selected content type.,,,,
+CQ-166,Tutorial,Academic,"# Recipe: Pancakes
+Mix flour and milk. Cook on a pan.",The requested output format should match the selected content type.,,,,
+CQ-167,Tutorial,Friendly,The school has approved a budget of 50000 rupees.,"Indoor plants have different watering needs; check soil moisture and provide drainage.
+---
+The listing states the mug has a stainless-steel body; no heat-retention duration is provided.
+---
+The pilot included 24 participants and reported mixed feedback; no cost outcome was reported.
+---
+The notes do not include grade outcomes, visitor counts, certification, budget, or survey data.",,,,
+CQ-168,Email,Professional,"Dear Principal, I humbly beseech your esteemed office to grant permission for the proposed sanitation initiative.",The request is to write a professional email to a school principal.,,,,
+CQ-169,Project report section,Concise,This is wrong!!!,The draft should use standard punctuation.,,,,
+CQ-170,Email,Professional,"Hello team, please review the draft by Friday. Thanks!",The student proposes a campus cleanliness drive and asks for permission; the date has not been decided.,,,,

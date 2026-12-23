@@ -1,0 +1,16 @@
+{
+  "dataset": "LCRB-60",
+  "dataset_version": "1.0",
+  "split": "all",
+  "scenario_count": 60,
+  "content_fault_cases": 36,
+  "valid_revision_controls": 12,
+  "true_positive": 36,
+  "false_negative": 0,
+  "false_positive": 0,
+  "true_negative": 12,
+  "detection_recall": 1.0,
+  "false_positive_rate": 0.0,
+  "workflow_interruption_cases_not_scored_for_content_detection": 12,
+  "warning": "Synthetic preliminary baseline result only; lexical checks do not establish semantic factual correctness."
+}

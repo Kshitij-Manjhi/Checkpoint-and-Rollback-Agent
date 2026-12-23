@@ -1,0 +1,74 @@
+{
+  "dataset": "Content-Diverse Degradation and Recovery Pilot",
+  "dataset_version": "2.0",
+  "scenario_count": 26,
+  "model": "qwen2.5:7b",
+  "ollama_url": "http://127.0.0.1:11434",
+  "experiment": "Content-diverse real-run validation + simulated B0/B1/B2 recovery pilot",
+  "baseline_definitions": {
+    "B0_NO_RECOVERY": "Never restore the candidate.",
+    "B1_BASIC_ROLLBACK": "Restore on empty draft, scenario-required sections/content missing, or configured prohibited phrase.",
+    "B2_VALIDATION_TRIGGERED": "Restore whenever real-run validator status is not PASS; workflow interruptions are failures."
+  },
+  "metrics": [
+    {
+      "baseline": "B0_NO_RECOVERY",
+      "scenarios": 26,
+      "fault_scenarios": 21,
+      "faults_flagged_by_validator": 20,
+      "fault_detection_recall": 0.9523809523809523,
+      "valid_controls": 5,
+      "valid_controls_flagged_by_validator": 0,
+      "validator_false_positive_rate_on_controls": 0.0,
+      "faults_restored_to_exact_safe_state": 0,
+      "recovery_success_rate": 0.0,
+      "false_rollbacks_on_valid_controls": 0,
+      "false_rollback_rate": 0.0,
+      "rollback_triggers": 0,
+      "median_validation_latency_ms": 619.31,
+      "median_decision_restore_latency_ms": null
+    },
+    {
+      "baseline": "B1_BASIC_ROLLBACK",
+      "scenarios": 26,
+      "fault_scenarios": 21,
+      "faults_flagged_by_validator": 20,
+      "fault_detection_recall": 0.9523809523809523,
+      "valid_controls": 5,
+      "valid_controls_flagged_by_validator": 0,
+      "validator_false_positive_rate_on_controls": 0.0,
+      "faults_restored_to_exact_safe_state": 11,
+      "recovery_success_rate": 0.5238095238095238,
+      "false_rollbacks_on_valid_controls": 0,
+      "false_rollback_rate": 0.0,
+      "rollback_triggers": 11,
+      "median_validation_latency_ms": 619.31,
+      "median_decision_restore_latency_ms": 6.7844
+    },
+    {
+      "baseline": "B2_VALIDATION_TRIGGERED",
+      "scenarios": 26,
+      "fault_scenarios": 21,
+      "faults_flagged_by_validator": 20,
+      "fault_detection_recall": 0.9523809523809523,
+      "valid_controls": 5,
+      "valid_controls_flagged_by_validator": 0,
+      "validator_false_positive_rate_on_controls": 0.0,
+      "faults_restored_to_exact_safe_state": 21,
+      "recovery_success_rate": 1.0,
+      "false_rollbacks_on_valid_controls": 0,
+      "false_rollback_rate": 0.0,
+      "rollback_triggers": 21,
+      "median_validation_latency_ms": 619.31,
+      "median_decision_restore_latency_ms": 3.9764
+    }
+  ],
+  "limitations": [
+    "Project-authored synthetic, content-diverse pilot dataset; not an externally validated benchmark.",
+    "Ollama validates each scenario once; B0/B1/B2 share that validation output.",
+    "Recovery behavior is simulated in isolated temporary stores, not measured from interactive UI clicks.",
+    "A validator flag is operationally defined as REJECT or NEEDS_REVIEW, not proof that a claim is false.",
+    "Human labels are needed to assess semantic correctness; lexical retrieval and local LLM judgments can err.",
+    "Timing is local machine timing and varies with model loading, hardware, and runtime conditions."
+  ]
+}

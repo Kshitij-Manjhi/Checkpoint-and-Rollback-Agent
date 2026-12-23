@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "checkpoint-rollback-agent"
+version = "0.15.0"
+description = "Local-first checkpointing, claim-level revision, validation, and rollback harness for a content-creation agent"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.32"]
+test = ["pytest>=8.0"]
+mysql = ["PyMySQL>=1.1.0"]
+
+[project.scripts]
+rollback-agent = "rollback_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

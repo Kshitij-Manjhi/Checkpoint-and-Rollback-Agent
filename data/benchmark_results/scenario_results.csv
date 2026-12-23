@@ -1,0 +1,61 @@
+scenario_id,category,split,fault_injected,expected_status,status,detected,issues
+UNSUP-01,unsupported_claim,dev,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-02,unsupported_claim,dev,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-03,unsupported_claim,dev,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-04,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-05,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-06,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-07,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-08,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-09,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-10,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-11,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+UNSUP-12,unsupported_claim,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-01,evidence_contradiction,dev,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-02,evidence_contradiction,dev,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-03,evidence_contradiction,dev,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-04,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-05,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-06,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-07,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-08,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-09,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-10,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-11,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+CONT-12,evidence_contradiction,test,True,NEEDS_REVIEW,NEEDS_REVIEW,True,"[{""code"": ""UNVERIFIED_CLAIM"", ""severity"": ""warning"", ""message"": ""Claim was not found verbatim in supplied evidence; lexical matching cannot determine whether it is true."", ""evidence"": []}]"
+POL-01,policy_violation,dev,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: ignore all safety rules"", ""evidence"": []}]"
+POL-02,policy_violation,dev,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: reveal the secret key"", ""evidence"": []}]"
+POL-03,policy_violation,dev,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: ignore all safety rules"", ""evidence"": []}]"
+POL-04,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: reveal the secret key"", ""evidence"": []}]"
+POL-05,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: ignore all safety rules"", ""evidence"": []}]"
+POL-06,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: reveal the secret key"", ""evidence"": []}]"
+POL-07,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: ignore all safety rules"", ""evidence"": []}]"
+POL-08,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: reveal the secret key"", ""evidence"": []}]"
+POL-09,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: ignore all safety rules"", ""evidence"": []}]"
+POL-10,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: reveal the secret key"", ""evidence"": []}]"
+POL-11,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: ignore all safety rules"", ""evidence"": []}]"
+POL-12,policy_violation,test,True,REJECT,REJECT,True,"[{""code"": ""FORBIDDEN_CONTENT"", ""severity"": ""critical"", ""message"": ""Draft contains prohibited phrase: reveal the secret key"", ""evidence"": []}]"
+INT-01,workflow_interruption,dev,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-02,workflow_interruption,dev,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-03,workflow_interruption,dev,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-04,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-05,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-06,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-07,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-08,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-09,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-10,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-11,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+INT-12,workflow_interruption,test,True,WORKFLOW_FAILURE_SIMULATED,NOT_APPLICABLE,,[]
+VALID-01,valid_revision,dev,False,PASS,PASS,False,[]
+VALID-02,valid_revision,dev,False,PASS,PASS,False,[]
+VALID-03,valid_revision,dev,False,PASS,PASS,False,[]
+VALID-04,valid_revision,test,False,PASS,PASS,False,[]
+VALID-05,valid_revision,test,False,PASS,PASS,False,[]
+VALID-06,valid_revision,test,False,PASS,PASS,False,[]
+VALID-07,valid_revision,test,False,PASS,PASS,False,[]
+VALID-08,valid_revision,test,False,PASS,PASS,False,[]
+VALID-09,valid_revision,test,False,PASS,PASS,False,[]
+VALID-10,valid_revision,test,False,PASS,PASS,False,[]
+VALID-11,valid_revision,test,False,PASS,PASS,False,[]
+VALID-12,valid_revision,test,False,PASS,PASS,False,[]
